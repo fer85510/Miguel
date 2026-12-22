@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "he_account_swapper",
+  "version": "${version}",
+  "name": "HE Account Swapper",
+  "description": "Swap Minecraft accounts in-game using a raw Microsoft session token.",
+  "authors": ["Hacking Everything"],
+  "entrypoints": {
+    "client": ["net.he.HackingEverything"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
